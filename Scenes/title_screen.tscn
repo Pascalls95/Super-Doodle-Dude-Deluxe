@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://v5phbsfrlo2t"]
 
 [ext_resource type="Script" uid="uid://ddc5qffw04hdl" path="res://Scripts/title_screen.gd" id="1_klylv"]
+[ext_resource type="FontFile" uid="uid://c4si22m4c0odj" path="res://Assets/Fonts/GamjaFlower-Regular.ttf" id="3_55kwv"]
 [ext_resource type="Texture2D" uid="uid://3o713grjgdm" path="res://Assets/Map/Screenshot_2026-07-13_at_6.40.31_PM-removebg-preview.png" id="3_twnyg"]
-[ext_resource type="FontFile" uid="uid://bohadtvjko7y0" path="res://Assets/Fonts/IndieFlower-Regular.ttf" id="4_55kwv"]
 [ext_resource type="FontFile" uid="uid://dsptsgprusm0u" path="res://Assets/Fonts/FingerPaint-Regular.ttf" id="4_twnyg"]
+[ext_resource type="Texture2D" uid="uid://b55ii4xytvuri" path="res://Assets/Player/Super Doodle Dude (1).png" id="5_55kwv"]
 
 [sub_resource type="CanvasTexture" id="CanvasTexture_twnyg"]
 
@@ -20,10 +21,10 @@ script = ExtResource("1_klylv")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1893846359]
 layout_mode = 0
-offset_left = -283.0
-offset_top = -160.0
-offset_right = 1119.0
-offset_bottom = 1058.0
+offset_left = -2.0
+offset_top = -2.0
+offset_right = 1148.0
+offset_bottom = 645.0
 texture = SubResource("CanvasTexture_twnyg")
 
 [node name="TextureRect2" type="TextureRect" parent="." unique_id=365425933]
@@ -37,25 +38,56 @@ texture = ExtResource("3_twnyg")
 
 [node name="Start Button" type="Button" parent="." unique_id=1411397273]
 layout_mode = 0
-offset_left = 17.0
-offset_top = 137.0
-offset_right = 218.0
-offset_bottom = 227.0
+offset_left = 475.0
+offset_top = 189.0
+offset_right = 676.0
+offset_bottom = 279.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("4_55kwv")
+theme_override_fonts/font = ExtResource("3_55kwv")
 theme_override_font_sizes/font_size = 61
 theme_override_styles/normal = SubResource("StyleBoxEmpty_55kwv")
-text = "Start"
+text = "START"
+
+[node name="Options Button" type="Button" parent="." unique_id=1560865423]
+layout_mode = 0
+offset_left = 475.0
+offset_top = 283.0
+offset_right = 676.0
+offset_bottom = 373.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_55kwv")
+theme_override_font_sizes/font_size = 61
+theme_override_styles/normal = SubResource("StyleBoxEmpty_55kwv")
+text = "OPTIONS"
+
+[node name="Achievements Button" type="Button" parent="." unique_id=1676409997]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 380.0
+offset_right = 751.0
+offset_bottom = 470.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_55kwv")
+theme_override_font_sizes/font_size = 61
+theme_override_styles/normal = SubResource("StyleBoxEmpty_55kwv")
+text = "ACHIEVEMENTS"
 
 [node name="Label" type="Label" parent="." unique_id=1761623740]
 layout_mode = 0
-offset_left = 49.0
-offset_top = 16.0
-offset_right = 1131.0
-offset_bottom = 145.0
+offset_left = 218.0
+offset_top = 50.0
+offset_right = 970.0
+offset_bottom = 179.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_twnyg")
 theme_override_font_sizes/font_size = 74
 text = "Super Doodle Dude"
 
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1510427227]
+position = Vector2(154.37498, 449.375)
+scale = Vector2(0.628788, 0.6091331)
+texture = ExtResource("5_55kwv")
+
 [connection signal="pressed" from="Start Button" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="Options Button" to="." method="_on_options_button_pressed"]
+[connection signal="pressed" from="Achievements Button" to="." method="_on_achievements_button_pressed"]
