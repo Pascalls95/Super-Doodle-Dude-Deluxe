@@ -83,7 +83,17 @@ theme_override_fonts/font = ExtResource("4_twnyg")
 theme_override_font_sizes/font_size = 74
 text = "Super Doodle Dude"
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1510427227]
+[node name="Label2" type="Label" parent="." unique_id=204623469]
+layout_mode = 0
+offset_left = 426.0
+offset_top = 612.0
+offset_right = 764.0
+offset_bottom = 633.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_55kwv")
+text = "©  2026 Pascalls Interactive Entertainment (PIE)"
+
+[node name="DoodleDude" type="Sprite2D" parent="." unique_id=1510427227]
 position = Vector2(154.37498, 449.375)
 scale = Vector2(0.628788, 0.6091331)
 texture = ExtResource("5_55kwv")

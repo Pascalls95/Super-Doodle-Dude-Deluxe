@@ -1,3 +1,10 @@
 [gd_scene format=3 uid="uid://45ku46h2jdl5"]
 
+[sub_resource type="CanvasTexture" id="CanvasTexture_y7yma"]
+
 [node name="Options" type="Node2D" unique_id=603662956]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1621432277]
+offset_right = 1160.0
+offset_bottom = 665.0
+texture = SubResource("CanvasTexture_y7yma")
