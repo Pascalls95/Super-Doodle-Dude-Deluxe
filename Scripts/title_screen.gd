@@ -44,30 +44,36 @@ func _on_achievements_button_pressed() -> void:
 
 
 func _on_start_button_mouse_entered() -> void:
-	%"Start Button".text = "> PLAY <"
+	$"MenuContainer/Start Button/LeftSymbol".show()
+	$"MenuContainer/Start Button/RightSymbol".show()
 	pass # Replace with function body.
 
 
 func _on_start_button_mouse_exited() -> void:
-	%"Start Button".text = "PLAY"
+	$"MenuContainer/Start Button/LeftSymbol".hide()
+	$"MenuContainer/Start Button/RightSymbol".hide()
 	pass # Replace with function body.
 
 
 func _on_options_button_mouse_entered() -> void:
-	%"Options Button".text = "> OPTIONS <"
+	$"MenuContainer/Options Button/LeftSymbol".show()
+	$"MenuContainer/Options Button/RightSymbol".show()
 	pass # Replace with function body.
 
 
 func _on_options_button_mouse_exited() -> void:
-	%"Options Button".text = "OPTIONS"
+	$"MenuContainer/Options Button/LeftSymbol".hide()
+	$"MenuContainer/Options Button/RightSymbol".hide()
 	pass # Replace with function body.
 
 
 func _on_achievements_button_mouse_entered() -> void:
-	%"Achievements Button".text = "> ACHIEVEMENTS <"
+	$"MenuContainer/Achievements Button/LeftSymbol".show()
+	$"MenuContainer/Achievements Button/RightSymbol".show()
 	pass # Replace with function body.
 
 
 func _on_achievements_button_mouse_exited() -> void:
-	%"Achievements Button".text = "ACHIEVEMENTS"
+	$"MenuContainer/Achievements Button/LeftSymbol".hide()
+	$"MenuContainer/Achievements Button/RightSymbol".hide()
 	pass # Replace with function body.

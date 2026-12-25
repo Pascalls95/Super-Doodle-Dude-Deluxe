@@ -44,13 +44,16 @@ offset_right = 998.0
 offset_bottom = 444.0
 texture = ExtResource("3_twnyg")
 
-[node name="Start Button" type="Button" parent="." unique_id=1411397273]
-unique_name_in_owner = true
+[node name="MenuContainer" type="VBoxContainer" parent="." unique_id=210429650]
 layout_mode = 0
-offset_left = 475.0
-offset_top = 189.0
-offset_right = 676.0
-offset_bottom = 279.0
+offset_left = 400.0
+offset_top = 250.0
+offset_right = 733.0
+offset_bottom = 444.0
+
+[node name="Start Button" type="Button" parent="MenuContainer" unique_id=1411397273]
+unique_name_in_owner = true
+layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_55kwv")
@@ -59,13 +62,31 @@ theme_override_styles/normal = SubResource("StyleBoxEmpty_12m1t")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_6vd4x")
 text = "START"
 
-[node name="Options Button" type="Button" parent="." unique_id=1560865423]
-unique_name_in_owner = true
+[node name="LeftSymbol" type="Label" parent="MenuContainer/Start Button" unique_id=1244854098]
+visible = false
 layout_mode = 0
-offset_left = 475.0
-offset_top = 283.0
-offset_right = 676.0
-offset_bottom = 373.0
+offset_left = 55.0
+offset_right = 95.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_55kwv")
+theme_override_font_sizes/font_size = 61
+text = ">"
+
+[node name="RightSymbol" type="Label" parent="MenuContainer/Start Button" unique_id=1887774530]
+visible = false
+layout_mode = 0
+offset_left = 248.0
+offset_right = 288.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_55kwv")
+theme_override_font_sizes/font_size = 61
+text = "<"
+
+[node name="Options Button" type="Button" parent="MenuContainer" unique_id=1560865423]
+unique_name_in_owner = true
+layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_55kwv")
@@ -74,13 +95,31 @@ theme_override_styles/normal = SubResource("StyleBoxEmpty_55kwv")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_n82rj")
 text = "OPTIONS"
 
-[node name="Achievements Button" type="Button" parent="." unique_id=1676409997]
-unique_name_in_owner = true
+[node name="LeftSymbol" type="Label" parent="MenuContainer/Options Button" unique_id=1361862562]
+visible = false
 layout_mode = 0
-offset_left = 418.0
-offset_top = 380.0
-offset_right = 751.0
-offset_bottom = 470.0
+offset_left = 35.0
+offset_right = 75.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_55kwv")
+theme_override_font_sizes/font_size = 61
+text = ">"
+
+[node name="RightSymbol" type="Label" parent="MenuContainer/Options Button" unique_id=2008778170]
+visible = false
+layout_mode = 0
+offset_left = 268.0
+offset_right = 308.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_55kwv")
+theme_override_font_sizes/font_size = 61
+text = "<"
+
+[node name="Achievements Button" type="Button" parent="MenuContainer" unique_id=1676409997]
+unique_name_in_owner = true
+layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_55kwv")
@@ -88,6 +127,28 @@ theme_override_font_sizes/font_size = 61
 theme_override_styles/normal = SubResource("StyleBoxEmpty_55kwv")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_0061g")
 text = "ACHIEVEMENTS"
+
+[node name="LeftSymbol" type="Label" parent="MenuContainer/Achievements Button" unique_id=1688329376]
+visible = false
+layout_mode = 0
+offset_left = -25.0
+offset_right = 15.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_55kwv")
+theme_override_font_sizes/font_size = 61
+text = ">"
+
+[node name="RightSymbol" type="Label" parent="MenuContainer/Achievements Button" unique_id=1114234642]
+visible = false
+layout_mode = 0
+offset_left = 338.0
+offset_right = 378.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_55kwv")
+theme_override_font_sizes/font_size = 61
+text = "<"
 
 [node name="Label" type="Label" parent="." unique_id=1761623740]
 layout_mode = 0
@@ -115,12 +176,12 @@ position = Vector2(154.37498, 449.375)
 scale = Vector2(0.628788, 0.6091331)
 texture = ExtResource("5_55kwv")
 
-[connection signal="mouse_entered" from="Start Button" to="." method="_on_start_button_mouse_entered"]
-[connection signal="mouse_exited" from="Start Button" to="." method="_on_start_button_mouse_exited"]
-[connection signal="pressed" from="Start Button" to="." method="_on_start_button_pressed"]
-[connection signal="mouse_entered" from="Options Button" to="." method="_on_options_button_mouse_entered"]
-[connection signal="mouse_exited" from="Options Button" to="." method="_on_options_button_mouse_exited"]
-[connection signal="pressed" from="Options Button" to="." method="_on_options_button_pressed"]
-[connection signal="mouse_entered" from="Achievements Button" to="." method="_on_achievements_button_mouse_entered"]
-[connection signal="mouse_exited" from="Achievements Button" to="." method="_on_achievements_button_mouse_exited"]
-[connection signal="pressed" from="Achievements Button" to="." method="_on_achievements_button_pressed"]
+[connection signal="mouse_entered" from="MenuContainer/Start Button" to="." method="_on_start_button_mouse_entered"]
+[connection signal="mouse_exited" from="MenuContainer/Start Button" to="." method="_on_start_button_mouse_exited"]
+[connection signal="pressed" from="MenuContainer/Start Button" to="." method="_on_start_button_pressed"]
+[connection signal="mouse_entered" from="MenuContainer/Options Button" to="." method="_on_options_button_mouse_entered"]
+[connection signal="mouse_exited" from="MenuContainer/Options Button" to="." method="_on_options_button_mouse_exited"]
+[connection signal="pressed" from="MenuContainer/Options Button" to="." method="_on_options_button_pressed"]
+[connection signal="mouse_entered" from="MenuContainer/Achievements Button" to="." method="_on_achievements_button_mouse_entered"]
+[connection signal="mouse_exited" from="MenuContainer/Achievements Button" to="." method="_on_achievements_button_mouse_exited"]
+[connection signal="pressed" from="MenuContainer/Achievements Button" to="." method="_on_achievements_button_pressed"]
