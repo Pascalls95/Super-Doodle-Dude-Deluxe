@@ -41,3 +41,33 @@ func _on_options_button_pressed() -> void:
 func _on_achievements_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/achievements.tscn")
 	pass # Replace with function body.
+
+
+func _on_start_button_mouse_entered() -> void:
+	%"Start Button".text = "> PLAY <"
+	pass # Replace with function body.
+
+
+func _on_start_button_mouse_exited() -> void:
+	%"Start Button".text = "PLAY"
+	pass # Replace with function body.
+
+
+func _on_options_button_mouse_entered() -> void:
+	%"Options Button".text = "> OPTIONS <"
+	pass # Replace with function body.
+
+
+func _on_options_button_mouse_exited() -> void:
+	%"Options Button".text = "OPTIONS"
+	pass # Replace with function body.
+
+
+func _on_achievements_button_mouse_entered() -> void:
+	%"Achievements Button".text = "> ACHIEVEMENTS <"
+	pass # Replace with function body.
+
+
+func _on_achievements_button_mouse_exited() -> void:
+	%"Achievements Button".text = "ACHIEVEMENTS"
+	pass # Replace with function body.

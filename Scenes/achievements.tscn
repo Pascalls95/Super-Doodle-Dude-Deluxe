@@ -8,3 +8,12 @@
 offset_right = 1174.0
 offset_bottom = 674.0
 texture = SubResource("CanvasTexture_o8d08")
+
+[node name="Label" type="Label" parent="." unique_id=1529281301]
+offset_left = 292.0
+offset_top = 260.0
+offset_right = 867.0
+offset_bottom = 329.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 50
+text = "UNDER CONSTRUCTION"
