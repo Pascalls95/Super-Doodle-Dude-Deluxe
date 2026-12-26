@@ -1,15 +1,22 @@
 [gd_scene format=3 uid="uid://c2iyr04yomluv"]
 
+[ext_resource type="Script" uid="uid://6a65apbvagvd" path="res://Scenes/achievements.gd" id="1_7xtne"]
+
 [sub_resource type="CanvasTexture" id="CanvasTexture_o8d08"]
 
-[node name="Achievements" type="Node2D" unique_id=1144667404]
+[node name="Achievements" type="Control" unique_id=2061412579]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_7xtne")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1404338964]
+layout_mode = 0
 offset_right = 1174.0
 offset_bottom = 674.0
 texture = SubResource("CanvasTexture_o8d08")
 
 [node name="Label" type="Label" parent="." unique_id=1529281301]
+layout_mode = 0
 offset_left = 292.0
 offset_top = 260.0
 offset_right = 867.0
@@ -18,8 +25,21 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 50
 text = "UNDER CONSTRUCTION"
 
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=97710946]
+layout_mode = 0
+offset_left = 326.0
+offset_top = 363.0
+offset_right = 896.0
+offset_bottom = 635.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=706214799]
+layout_mode = 2
+
 [node name="Button" type="Button" parent="." unique_id=2023053896]
-offset_left = 453.0
-offset_top = 76.0
-offset_right = 535.0
-offset_bottom = 137.0
+layout_mode = 0
+offset_left = 547.0
+offset_top = 108.0
+offset_right = 700.0
+offset_bottom = 205.0
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
