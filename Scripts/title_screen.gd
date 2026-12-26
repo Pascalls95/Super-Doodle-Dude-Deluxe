@@ -1,14 +1,12 @@
 extends Control 
 
-@export var speed := 100.0
-
 var direction := Vector2(1,1).normalized()
 
 @onready var doodle = $DoodleDude
 
 func _process(delta: float) -> void:
-	doodle.position += direction * speed * delta
-	doodle.rotation += 0.75 * delta
+	doodle.position += direction * GameSettings.drift_speed * delta
+	doodle.rotation += GameSettings.spin_speed * delta
 		
 	var screen_size = get_viewport_rect().size
 	var half_size = doodle.texture.get_size() * doodle.scale / 2

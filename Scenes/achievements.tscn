@@ -17,3 +17,9 @@ offset_bottom = 329.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 50
 text = "UNDER CONSTRUCTION"
+
+[node name="Button" type="Button" parent="." unique_id=2023053896]
+offset_left = 453.0
+offset_top = 76.0
+offset_right = 535.0
+offset_bottom = 137.0

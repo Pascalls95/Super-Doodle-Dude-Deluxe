@@ -18,5 +18,8 @@ func _on_body_entered(body):
 		GameManager.add_score(10)
 		body.update_score()
 		body.update_lives()
+		
+		AchievementManager.unlock_achievement("oooh_shiny")
+		
 		queue_free()
 	

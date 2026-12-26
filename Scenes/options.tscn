@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://45ku46h2jdl5"]
 
+[ext_resource type="Script" uid="uid://dc3kqjo1y00f" path="res://Scripts/options.gd" id="1_prnvy"]
+
 [sub_resource type="CanvasTexture" id="CanvasTexture_y7yma"]
 
 [node name="Options" type="Node2D" unique_id=603662956]
+script = ExtResource("1_prnvy")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1621432277]
 offset_right = 1160.0
@@ -17,3 +20,33 @@ offset_bottom = 329.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 50
 text = "UNDER CONSTRUCTION"
+
+[node name="DriftSpeedSlider" type="HSlider" parent="." unique_id=1084696465]
+offset_left = 86.0
+offset_top = 81.0
+offset_right = 297.0
+offset_bottom = 97.0
+min_value = 20.0
+max_value = 1000.0
+step = 10.0
+value = 20.0
+
+[node name="SpinSpeedSlider" type="HSlider" parent="." unique_id=1085876102]
+offset_left = 83.0
+offset_top = 108.0
+offset_right = 305.0
+offset_bottom = 124.0
+min_value = 1.0
+max_value = 5.0
+step = 0.25
+value = 1.0
+
+[node name="Button" type="Button" parent="." unique_id=1827263731]
+offset_left = 453.0
+offset_top = 76.0
+offset_right = 535.0
+offset_bottom = 137.0
+
+[connection signal="value_changed" from="DriftSpeedSlider" to="." method="_on_drift_speed_slider_value_changed"]
+[connection signal="value_changed" from="SpinSpeedSlider" to="." method="_on_spin_speed_slider_value_changed"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
