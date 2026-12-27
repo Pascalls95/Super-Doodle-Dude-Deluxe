@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://gsjhjsvl4l3o"
-path="res://.godot/imported/Super Doodle Dude (3).png-cfab53d75087925ad32ee5f058e90020.ctex"
+path="res://.godot/imported/Super Doodle Dude (3).png-2a68117035db9cfb6ac28d57d9acb743.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Player/Super Doodle Dude (3).png"
-dest_files=["res://.godot/imported/Super Doodle Dude (3).png-cfab53d75087925ad32ee5f058e90020.ctex"]
+source_file="res://Assets/Player/default/Super Doodle Dude (3).png"
+dest_files=["res://.godot/imported/Super Doodle Dude (3).png-2a68117035db9cfb6ac28d57d9acb743.ctex"]
 
 [params]
 

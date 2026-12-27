@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://v7634u1qni34"
-path="res://.godot/imported/Super Doodle Dude (24).png-58075b86b3318f2506223e1dcfd252fb.ctex"
+uid="uid://cgul5mucjwsve"
+path="res://.godot/imported/Super Doodle Dude (26).png-0d36f6fc8cdc5d81e6d9cf3f6ab0829e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Player/Super Doodle Dude (24).png"
-dest_files=["res://.godot/imported/Super Doodle Dude (24).png-58075b86b3318f2506223e1dcfd252fb.ctex"]
+source_file="res://Assets/Player/honouredone/Super Doodle Dude (26).png"
+dest_files=["res://.godot/imported/Super Doodle Dude (26).png-0d36f6fc8cdc5d81e6d9cf3f6ab0829e.ctex"]
 
 [params]
 

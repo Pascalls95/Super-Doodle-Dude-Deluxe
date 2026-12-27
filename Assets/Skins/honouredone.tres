@@ -1,13 +1,13 @@
 [gd_resource type="SpriteFrames" format=3 uid="uid://bi3igt5q5gr0g"]
 
-[ext_resource type="Texture2D" uid="uid://v7634u1qni34" path="res://Assets/Player/Super Doodle Dude (24).png" id="1_x81c4"]
-[ext_resource type="Texture2D" uid="uid://c2hopuf3n5ja5" path="res://Assets/Player/Super Doodle Dude (6).png" id="2_n5fcm"]
-[ext_resource type="Texture2D" uid="uid://cjqe42s5fiyjq" path="res://Assets/Player/Super Doodle Dude (7).png" id="3_pe32l"]
-[ext_resource type="Texture2D" uid="uid://c7cvvht4ll2ro" path="res://Assets/Player/Super Doodle Dude (8).png" id="4_ih7r2"]
-[ext_resource type="Texture2D" uid="uid://cw6l1ytqev8yi" path="res://Assets/Player/Super Doodle Dude (2).png" id="5_2s87b"]
-[ext_resource type="Texture2D" uid="uid://gsjhjsvl4l3o" path="res://Assets/Player/Super Doodle Dude (3).png" id="6_37v6l"]
-[ext_resource type="Texture2D" uid="uid://cqj2gp8x7j07e" path="res://Assets/Player/Super Doodle Dude (4).png" id="7_aine8"]
-[ext_resource type="Texture2D" uid="uid://cyf54sbkknmn1" path="res://Assets/Player/Super Doodle Dude (5).png" id="8_u8mm4"]
+[ext_resource type="Texture2D" uid="uid://v7634u1qni34" path="res://Assets/Player/honouredone/Super Doodle Dude (24).png" id="1_x81c4"]
+[ext_resource type="Texture2D" uid="uid://dfam3x4k5k0gw" path="res://Assets/Player/honouredone/Super Doodle Dude (29).png" id="2_n5fcm"]
+[ext_resource type="Texture2D" uid="uid://cbhdic4oft20t" path="res://Assets/Player/honouredone/Super Doodle Dude (30).png" id="3_pe32l"]
+[ext_resource type="Texture2D" uid="uid://cgypipk5rpd3g" path="res://Assets/Player/honouredone/Super Doodle Dude (31).png" id="4_ih7r2"]
+[ext_resource type="Texture2D" uid="uid://cbp8nqvvu1lwx" path="res://Assets/Player/honouredone/Super Doodle Dude (25).png" id="5_2s87b"]
+[ext_resource type="Texture2D" uid="uid://cgul5mucjwsve" path="res://Assets/Player/honouredone/Super Doodle Dude (26).png" id="6_37v6l"]
+[ext_resource type="Texture2D" uid="uid://btgqphml24l3b" path="res://Assets/Player/honouredone/Super Doodle Dude (27).png" id="7_aine8"]
+[ext_resource type="Texture2D" uid="uid://cpsm1vhvtdfp8" path="res://Assets/Player/honouredone/Super Doodle Dude (28).png" id="8_u8mm4"]
 
 [resource]
 animations = [{
