@@ -1,0 +1,52 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bi3igt5q5gr0g"]
+
+[ext_resource type="Texture2D" uid="uid://v7634u1qni34" path="res://Assets/Player/Super Doodle Dude (24).png" id="1_x81c4"]
+[ext_resource type="Texture2D" uid="uid://c2hopuf3n5ja5" path="res://Assets/Player/Super Doodle Dude (6).png" id="2_n5fcm"]
+[ext_resource type="Texture2D" uid="uid://cjqe42s5fiyjq" path="res://Assets/Player/Super Doodle Dude (7).png" id="3_pe32l"]
+[ext_resource type="Texture2D" uid="uid://c7cvvht4ll2ro" path="res://Assets/Player/Super Doodle Dude (8).png" id="4_ih7r2"]
+[ext_resource type="Texture2D" uid="uid://cw6l1ytqev8yi" path="res://Assets/Player/Super Doodle Dude (2).png" id="5_2s87b"]
+[ext_resource type="Texture2D" uid="uid://gsjhjsvl4l3o" path="res://Assets/Player/Super Doodle Dude (3).png" id="6_37v6l"]
+[ext_resource type="Texture2D" uid="uid://cqj2gp8x7j07e" path="res://Assets/Player/Super Doodle Dude (4).png" id="7_aine8"]
+[ext_resource type="Texture2D" uid="uid://cyf54sbkknmn1" path="res://Assets/Player/Super Doodle Dude (5).png" id="8_u8mm4"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_x81c4")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_n5fcm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_pe32l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ih7r2")
+}],
+"loop": false,
+"name": &"jump",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_2s87b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_37v6l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_aine8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_u8mm4")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 12.0
+}]
