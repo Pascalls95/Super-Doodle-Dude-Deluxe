@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c2iyr04yomluv"]
 
-[ext_resource type="Script" uid="uid://6a65apbvagvd" path="res://Scenes/achievements.gd" id="1_7xtne"]
+[ext_resource type="Script" uid="uid://6a65apbvagvd" path="res://Scripts/achievements.gd" id="1_7xtne"]
 
 [sub_resource type="CanvasTexture" id="CanvasTexture_o8d08"]
 
