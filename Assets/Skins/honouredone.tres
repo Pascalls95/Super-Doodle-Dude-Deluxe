@@ -6,7 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://cgypipk5rpd3g" path="res://Assets/Player/honouredone/Super Doodle Dude (31).png" id="4_ih7r2"]
 [ext_resource type="Texture2D" uid="uid://cbp8nqvvu1lwx" path="res://Assets/Player/honouredone/Super Doodle Dude (25).png" id="5_2s87b"]
 [ext_resource type="Texture2D" uid="uid://cgul5mucjwsve" path="res://Assets/Player/honouredone/Super Doodle Dude (26).png" id="6_37v6l"]
-[ext_resource type="Texture2D" uid="uid://btgqphml24l3b" path="res://Assets/Player/honouredone/Super Doodle Dude (27).png" id="7_aine8"]
+[ext_resource type="Texture2D" uid="uid://bs0qk8mfqghmg" path="res://Assets/Player/honouredone/Super Doodle Dude (32).png" id="7_vaopc"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_x81c4"]
 load_path = "res://.godot/imported/Super Doodle Dude (27).png-1a1516c529d630b24316125bb474c3c3.ctex"
@@ -46,7 +46,7 @@ animations = [{
 "texture": SubResource("CompressedTexture2D_x81c4")
 }, {
 "duration": 1.0,
-"texture": ExtResource("7_aine8")
+"texture": ExtResource("7_vaopc")
 }],
 "loop": true,
 "name": &"walk",

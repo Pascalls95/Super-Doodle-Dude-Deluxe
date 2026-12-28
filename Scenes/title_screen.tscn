@@ -10,11 +10,17 @@
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_12m1t"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8mikk"]
+
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6vd4x"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_55kwv"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sqelc"]
+
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n82rj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w5sh6"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0061g"]
 
@@ -59,6 +65,7 @@ theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_55kwv")
 theme_override_font_sizes/font_size = 61
 theme_override_styles/normal = SubResource("StyleBoxEmpty_12m1t")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_8mikk")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_6vd4x")
 text = "START"
 
@@ -92,6 +99,7 @@ theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_55kwv")
 theme_override_font_sizes/font_size = 61
 theme_override_styles/normal = SubResource("StyleBoxEmpty_55kwv")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_sqelc")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_n82rj")
 text = "OPTIONS"
 
@@ -125,6 +133,7 @@ theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_55kwv")
 theme_override_font_sizes/font_size = 61
 theme_override_styles/normal = SubResource("StyleBoxEmpty_55kwv")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w5sh6")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_0061g")
 text = "ACHIEVEMENTS"
 
