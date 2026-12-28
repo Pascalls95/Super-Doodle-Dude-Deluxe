@@ -19,6 +19,7 @@ config/features=PackedStringArray("4.6", "Mobile")
 GameManager="*uid://cdigac0r5yij8"
 GameSettings="*uid://koe0ekfpnv5r"
 AchievementManager="*uid://dmoubiky8ipuu"
+SkinManager="*uid://r5ykdtm8aqba"
 
 [display]
 

@@ -9,7 +9,7 @@ var skins = {
 	"honouredone": preload("res://Assets/Skins/honouredone.tres")
 }
 
-var selected_skin: String = "default"
+var selected_skin: String = "honouredone"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

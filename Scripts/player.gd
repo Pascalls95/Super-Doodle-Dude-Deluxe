@@ -47,6 +47,7 @@ func update_score():
 func _ready():
 	update_score()
 	update_lives()
+	$AnimatedSprite2D.sprite_frames = SkinManager.get_sprite_frames()
 
 func update_lives():
 	lives_label.text = "Lives: " + str(GameManager.lives)

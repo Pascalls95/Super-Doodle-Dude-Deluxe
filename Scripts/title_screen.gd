@@ -4,6 +4,9 @@ var direction := Vector2(1,1).normalized()
 
 @onready var doodle = $DoodleDude
 
+func _ready():
+	doodle.texture = SkinManager.get_menu_texture()
+
 func _process(delta: float) -> void:
 	doodle.position += direction * GameSettings.drift_speed * delta
 	doodle.rotation += GameSettings.spin_speed * delta
