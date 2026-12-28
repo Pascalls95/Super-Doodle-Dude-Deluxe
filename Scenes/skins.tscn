@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c58erl0kjoqrt"]
 
 [ext_resource type="Texture2D" uid="uid://b55ii4xytvuri" path="res://Assets/Player/default/Super Doodle Dude (1).png" id="1_2a2m2"]
+[ext_resource type="Script" uid="uid://dij2nubpf7vx0" path="res://Scenes/skins.gd" id="1_y0c4h"]
 [ext_resource type="Texture2D" uid="uid://v7634u1qni34" path="res://Assets/Player/honouredone/Super Doodle Dude (24).png" id="2_y0c4h"]
 
 [sub_resource type="CanvasTexture" id="CanvasTexture_n78t4"]
@@ -8,6 +9,7 @@
 [node name="Skins" type="Control" unique_id=1150454783]
 layout_mode = 3
 anchors_preset = 0
+script = ExtResource("1_y0c4h")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=713746241]
 layout_mode = 0
@@ -39,3 +41,7 @@ offset_right = 654.0
 offset_bottom = 461.0
 scale = Vector2(0.5, 0.5)
 texture_normal = ExtResource("2_y0c4h")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Default" to="." method="_on_default_pressed"]
+[connection signal="pressed" from="Honoured One" to="." method="_on_honoured_one_pressed"]
