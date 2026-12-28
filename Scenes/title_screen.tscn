@@ -3,8 +3,10 @@
 [ext_resource type="Script" uid="uid://ddc5qffw04hdl" path="res://Scripts/title_screen.gd" id="1_klylv"]
 [ext_resource type="FontFile" uid="uid://c4si22m4c0odj" path="res://Assets/Fonts/GamjaFlower-Regular.ttf" id="3_55kwv"]
 [ext_resource type="Texture2D" uid="uid://3o713grjgdm" path="res://Assets/Map/Screenshot_2026-07-13_at_6.40.31_PM-removebg-preview.png" id="3_twnyg"]
+[ext_resource type="Texture2D" uid="uid://w4uk3c1js1mj" path="res://Assets/Buttons/Super Doodle Dude (33).png" id="4_6vd4x"]
 [ext_resource type="FontFile" uid="uid://dsptsgprusm0u" path="res://Assets/Fonts/FingerPaint-Regular.ttf" id="4_twnyg"]
 [ext_resource type="Texture2D" uid="uid://b55ii4xytvuri" path="res://Assets/Player/default/Super Doodle Dude (1).png" id="5_55kwv"]
+[ext_resource type="Texture2D" uid="uid://cnxioyrfdhj50" path="res://Assets/Buttons/Super Doodle Dude (34).png" id="5_n82rj"]
 
 [sub_resource type="CanvasTexture" id="CanvasTexture_twnyg"]
 
@@ -158,6 +160,17 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_55kwv")
 theme_override_font_sizes/font_size = 61
 text = "<"
+
+[node name="Skin Button" type="TextureButton" parent="." unique_id=1231582234]
+layout_mode = 0
+offset_left = 997.99994
+offset_top = 523.00006
+offset_right = 1203.0
+offset_bottom = 682.00006
+scale = Vector2(0.35, 0.35)
+texture_normal = ExtResource("4_6vd4x")
+texture_pressed = ExtResource("5_n82rj")
+texture_hover = ExtResource("5_n82rj")
 
 [node name="Label" type="Label" parent="." unique_id=1761623740]
 layout_mode = 0
