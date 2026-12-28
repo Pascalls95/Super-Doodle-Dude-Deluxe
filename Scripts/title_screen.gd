@@ -43,6 +43,9 @@ func _on_achievements_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/achievements.tscn")
 	pass # Replace with function body.
 
+func _on_skin_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://Scenes/skins.tscn")
+	pass # Replace with function body.
 
 func _on_start_button_mouse_entered() -> void:
 	$"MenuContainer/Start Button/LeftSymbol".show()

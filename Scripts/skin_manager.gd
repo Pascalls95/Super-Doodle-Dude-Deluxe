@@ -18,7 +18,7 @@ var skins = {
 		}
 }
 
-var selected_skin: String = "honouredone"
+var selected_skin: String = "default"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
