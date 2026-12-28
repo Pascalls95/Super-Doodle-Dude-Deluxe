@@ -12,12 +12,14 @@ func _process(delta: float) -> void:
 
 func _on_default_pressed() -> void:
 	SkinManager.select_skin("default")
+	get_tree().change_scene_to_file("res://Scenes/title_screen.tscn")
 	pass # Replace with function body.
 
 
 
 func _on_honoured_one_pressed() -> void:
 	SkinManager.select_skin("honouredone")
+	get_tree().change_scene_to_file("res://Scenes/title_screen.tscn")
 	pass # Replace with function body.
 
 
