@@ -5,8 +5,17 @@ signal skin_changed(skin_id: String)
 const SAVE_PATH = "users://skins.cfg"
 
 var skins = {
-	"default": preload("res://Assets/Skins/default.tres"),
-	"honouredone": preload("res://Assets/Skins/honouredone.tres")
+	"default": {
+		"frames": preload("res://Assets/Skins/default.tres"),
+		"menu_texture": preload("res://Assets/Player/default/Super Doodle Dude (1).png"),
+		"offset": Vector2(0, 0)
+		},
+		
+	"honouredone": {
+		"frames": preload("res://Assets/Skins/honouredone.tres"),
+		"menu_texture": preload("res://Assets/Player/honouredone/Super Doodle Dude (24).png"),
+		"offset": Vector2(0, -15)
+		}
 }
 
 var selected_skin: String = "honouredone"
@@ -27,10 +36,13 @@ func select_skin(skin_id: String):
 	skin_changed.emit(selected_skin) 
 
 func get_sprite_frames() -> SpriteFrames:
-	return skins[selected_skin]
+	return skins[selected_skin]["frames"]
 	
 func get_menu_texture() -> Texture2D:
-	return skins[selected_skin].get_frame_texture("idle", 0)
+	return skins[selected_skin]["menu_texture"]
+	
+func get_skin_offset() -> Vector2:
+	return skins[selected_skin]["offset"]
 
 func save_skin():
 	var config = ConfigFile.new()
