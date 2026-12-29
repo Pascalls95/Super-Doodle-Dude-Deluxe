@@ -22,7 +22,18 @@ func _on_honoured_one_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/title_screen.tscn")
 	pass # Replace with function body.
 
+func _on_back_button_mouse_entered() -> void:
+	$"Back Button/LeftSymbol".show()
+	$"Back Button/RightSymbol".show()
+	pass # Replace with function body.
+	
 
-func _on_button_pressed() -> void:
+func _on_back_button_mouse_exited() -> void:
+	$"Back Button/LeftSymbol".hide()
+	$"Back Button/RightSymbol".hide()
+	pass # Replace with function body.
+
+
+func _on_back_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/title_screen.tscn")
 	pass # Replace with function body.
