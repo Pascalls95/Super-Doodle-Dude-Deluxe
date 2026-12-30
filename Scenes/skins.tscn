@@ -48,23 +48,25 @@ text = "Doodle Dude"
 [node name="LeftSymbol" type="Label" parent="Default" unique_id=2046595477]
 visible = false
 layout_mode = 0
-offset_left = -30.0
-offset_right = 10.0
-offset_bottom = 62.0
+offset_left = 24.0
+offset_top = 340.0
+offset_right = 74.0
+offset_bottom = 402.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_aqvyx")
-theme_override_font_sizes/font_size = 61
+theme_override_font_sizes/font_size = 30
 text = ">"
 
 [node name="RightSymbol" type="Label" parent="Default" unique_id=667099569]
 visible = false
 layout_mode = 0
-offset_left = 150.0
-offset_right = 190.0
-offset_bottom = 62.0
+offset_left = 190.0
+offset_top = 340.0
+offset_right = 230.0
+offset_bottom = 402.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_aqvyx")
-theme_override_font_sizes/font_size = 61
+theme_override_font_sizes/font_size = 30
 text = "<"
 
 [node name="Honoured One" type="TextureButton" parent="." unique_id=48248734]
@@ -87,26 +89,28 @@ theme_override_fonts/font = ExtResource("4_aqvyx")
 theme_override_font_sizes/font_size = 30
 text = "Honoured One"
 
-[node name="LeftSymbol" type="Label" parent="Honoured One" unique_id=549262025]
+[node name="LeftSymbol" type="Label" parent="Honoured One" unique_id=1247750896]
 visible = false
 layout_mode = 0
-offset_left = -30.0
-offset_right = 10.0
-offset_bottom = 62.0
+offset_left = 82.0
+offset_top = 420.0
+offset_right = 132.0
+offset_bottom = 482.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_aqvyx")
-theme_override_font_sizes/font_size = 61
+theme_override_font_sizes/font_size = 30
 text = ">"
 
-[node name="RightSymbol" type="Label" parent="Honoured One" unique_id=288453024]
+[node name="RightSymbol" type="Label" parent="Honoured One" unique_id=392670591]
 visible = false
 layout_mode = 0
-offset_left = 150.0
-offset_right = 190.0
-offset_bottom = 62.0
+offset_left = 272.0
+offset_top = 422.0
+offset_right = 312.0
+offset_bottom = 484.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_aqvyx")
-theme_override_font_sizes/font_size = 61
+theme_override_font_sizes/font_size = 30
 text = "<"
 
 [node name="Santa" type="TextureButton" parent="." unique_id=1730627975]
@@ -129,26 +133,28 @@ theme_override_fonts/font = ExtResource("4_aqvyx")
 theme_override_font_sizes/font_size = 30
 text = "Santa"
 
-[node name="LeftSymbol" type="Label" parent="Santa" unique_id=1404739618]
+[node name="LeftSymbol" type="Label" parent="Santa" unique_id=788229137]
 visible = false
 layout_mode = 0
-offset_left = -30.0
-offset_right = 10.0
-offset_bottom = 62.0
+offset_left = 64.0
+offset_top = 420.0
+offset_right = 114.0
+offset_bottom = 482.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_aqvyx")
-theme_override_font_sizes/font_size = 61
+theme_override_font_sizes/font_size = 30
 text = ">"
 
-[node name="RightSymbol" type="Label" parent="Santa" unique_id=123843274]
+[node name="RightSymbol" type="Label" parent="Santa" unique_id=2005598065]
 visible = false
 layout_mode = 0
-offset_left = 150.0
-offset_right = 190.0
-offset_bottom = 62.0
+offset_left = 186.0
+offset_top = 420.0
+offset_right = 226.0
+offset_bottom = 482.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_aqvyx")
-theme_override_font_sizes/font_size = 61
+theme_override_font_sizes/font_size = 30
 text = "<"
 
 [node name="Label" type="Label" parent="." unique_id=505096945]
@@ -200,8 +206,14 @@ theme_override_fonts/font = ExtResource("4_aqvyx")
 theme_override_font_sizes/font_size = 61
 text = "<"
 
+[connection signal="mouse_entered" from="Default" to="." method="_on_default_mouse_entered"]
+[connection signal="mouse_exited" from="Default" to="." method="_on_default_mouse_exited"]
 [connection signal="pressed" from="Default" to="." method="_on_default_pressed"]
+[connection signal="mouse_entered" from="Honoured One" to="." method="_on_honoured_one_mouse_entered"]
+[connection signal="mouse_exited" from="Honoured One" to="." method="_on_honoured_one_mouse_exited"]
 [connection signal="pressed" from="Honoured One" to="." method="_on_honoured_one_pressed"]
+[connection signal="mouse_entered" from="Santa" to="." method="_on_santa_mouse_entered"]
+[connection signal="mouse_exited" from="Santa" to="." method="_on_santa_mouse_exited"]
 [connection signal="pressed" from="Santa" to="." method="_on_santa_pressed"]
 [connection signal="mouse_entered" from="Back Button" to="." method="_on_back_button_mouse_entered"]
 [connection signal="mouse_exited" from="Back Button" to="." method="_on_back_button_mouse_exited"]
