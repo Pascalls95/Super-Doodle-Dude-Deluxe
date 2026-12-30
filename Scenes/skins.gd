@@ -67,8 +67,7 @@ func _on_default_mouse_entered() -> void:
 
 
 func _on_default_mouse_exited() -> void:
-	$"Default/LeftSymbol".hide()
-	$"Default/RightSymbol".hide()
+	update_selected_indicator()
 	pass # Replace with function body.
 
 
@@ -79,18 +78,16 @@ func _on_honoured_one_mouse_entered() -> void:
 
 
 func _on_honoured_one_mouse_exited() -> void:
-	$"Honoured One/LeftSymbol".hide()
-	$"Honoured One/RightSymbol".hide()
+	update_selected_indicator()
 	pass # Replace with function body.
 
 
 func _on_santa_mouse_entered() -> void:
-	$"Santa/LeftSymbol".hide()
-	$"Santa/RightSymbol".hide()
+	$"Santa/LeftSymbol".show()
+	$"Santa/RightSymbol".show()
 	pass # Replace with function body.
 
 
 func _on_santa_mouse_exited() -> void:
-	$"Santa/LeftSymbol".hide()
-	$"Santa/RightSymbol".hide()
+	update_selected_indicator()
 	pass # Replace with function body.
