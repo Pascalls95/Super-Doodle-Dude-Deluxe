@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://do6h4j3uohivp"]
 
 [ext_resource type="Script" uid="uid://ddc5qffw04hdl" path="res://Scripts/title_screen.gd" id="1_8yanq"]
-[ext_resource type="Texture2D" uid="uid://dl8rgjbb3bnpb" path="res://Assets/Map/Screenshot 2026-07-13 at 6.28.23 PM.png" id="2_fi2y0"]
-[ext_resource type="Texture2D" uid="uid://bb2dfhatjfoax" path="res://Assets/Map/Screenshot_2026-07-13_at_6.40.31_PM-removebg-preview.png" id="3_em7vc"]
+[ext_resource type="Texture2D" uid="uid://3o713grjgdm" path="res://Assets/Map/Screenshot_2026-07-13_at_6.40.31_PM-removebg-preview.png" id="3_em7vc"]
 [ext_resource type="FontFile" uid="uid://bohadtvjko7y0" path="res://Assets/Fonts/IndieFlower-Regular.ttf" id="4_4suit"]
 [ext_resource type="FontFile" uid="uid://dsptsgprusm0u" path="res://Assets/Fonts/FingerPaint-Regular.ttf" id="5_wqrt5"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_gdxnu"]
 
 [node name="Title Screen" type="Control" unique_id=761514124]
 layout_mode = 3
@@ -21,7 +22,7 @@ offset_left = 7.0
 offset_top = 6.0
 offset_right = 1298.0
 offset_bottom = 1224.0
-texture = ExtResource("2_fi2y0")
+texture = SubResource("CanvasTexture_gdxnu")
 
 [node name="TextureRect2" type="TextureRect" parent="." unique_id=365425933]
 visible = false

@@ -15,7 +15,13 @@ var skins = {
 		"frames": preload("res://Assets/Skins/honouredone.tres"),
 		"menu_texture": preload("res://Assets/Player/honouredone/Super Doodle Dude (24).png"),
 		"offset": Vector2(0, -15)
-		}
+		},
+	
+	"santa": {
+		"frames": preload("res://Assets/Skins/santa.tres"),
+		"menu_texture": preload("res://Assets/Player/santa/Super Doodle Dude (35).png"),
+		"offset": Vector2(0, -15)
+	}
 }
 
 var selected_skin: String = "default"

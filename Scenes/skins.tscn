@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://dij2nubpf7vx0" path="res://Scenes/skins.gd" id="1_y0c4h"]
 [ext_resource type="Texture2D" uid="uid://v7634u1qni34" path="res://Assets/Player/honouredone/Super Doodle Dude (24).png" id="2_y0c4h"]
 [ext_resource type="FontFile" uid="uid://c4si22m4c0odj" path="res://Assets/Fonts/GamjaFlower-Regular.ttf" id="4_aqvyx"]
+[ext_resource type="Texture2D" uid="uid://f5fxfc0ekg8o" path="res://Assets/Player/santa/Super Doodle Dude (35).png" id="5_u8to8"]
 
 [sub_resource type="CanvasTexture" id="CanvasTexture_n78t4"]
 
@@ -68,10 +69,10 @@ text = "<"
 
 [node name="Honoured One" type="TextureButton" parent="." unique_id=48248734]
 layout_mode = 0
-offset_left = 225.0
-offset_top = 65.0
-offset_right = 558.0
-offset_bottom = 468.0
+offset_left = 364.0
+offset_top = 68.0
+offset_right = 697.0
+offset_bottom = 471.0
 scale = Vector2(0.5, 0.5)
 texture_normal = ExtResource("2_y0c4h")
 
@@ -98,6 +99,48 @@ theme_override_font_sizes/font_size = 61
 text = ">"
 
 [node name="RightSymbol" type="Label" parent="Honoured One" unique_id=288453024]
+visible = false
+layout_mode = 0
+offset_left = 150.0
+offset_right = 190.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_aqvyx")
+theme_override_font_sizes/font_size = 61
+text = "<"
+
+[node name="Santa" type="TextureButton" parent="." unique_id=1730627975]
+layout_mode = 0
+offset_left = 210.0
+offset_top = 69.0
+offset_right = 543.0
+offset_bottom = 474.0
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("5_u8to8")
+
+[node name="Santa" type="Label" parent="Santa" unique_id=1125084472]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 422.0
+offset_right = 178.0
+offset_bottom = 453.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_aqvyx")
+theme_override_font_sizes/font_size = 30
+text = "Santa"
+
+[node name="LeftSymbol" type="Label" parent="Santa" unique_id=1404739618]
+visible = false
+layout_mode = 0
+offset_left = -30.0
+offset_right = 10.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_aqvyx")
+theme_override_font_sizes/font_size = 61
+text = ">"
+
+[node name="RightSymbol" type="Label" parent="Santa" unique_id=123843274]
 visible = false
 layout_mode = 0
 offset_left = 150.0
@@ -159,6 +202,7 @@ text = "<"
 
 [connection signal="pressed" from="Default" to="." method="_on_default_pressed"]
 [connection signal="pressed" from="Honoured One" to="." method="_on_honoured_one_pressed"]
+[connection signal="pressed" from="Santa" to="." method="_on_santa_pressed"]
 [connection signal="mouse_entered" from="Back Button" to="." method="_on_back_button_mouse_entered"]
 [connection signal="mouse_exited" from="Back Button" to="." method="_on_back_button_mouse_exited"]
 [connection signal="pressed" from="Back Button" to="." method="_on_back_button_pressed"]
