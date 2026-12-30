@@ -26,40 +26,106 @@ texture = SubResource("CanvasTexture_n78t4")
 
 [node name="Default" type="TextureButton" parent="." unique_id=689539313]
 layout_mode = 0
-offset_left = 159.0
-offset_top = 135.0
-offset_right = 390.0
-offset_bottom = 458.0
+offset_left = 56.0
+offset_top = 108.0
+offset_right = 287.0
+offset_bottom = 431.0
 scale = Vector2(0.5, 0.5)
 texture_normal = ExtResource("1_2a2m2")
 
+[node name="DoodleDude" type="Label" parent="Default" unique_id=425945756]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 340.0
+offset_right = 198.0
+offset_bottom = 382.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_aqvyx")
+theme_override_font_sizes/font_size = 30
+text = "Doodle Dude"
+
+[node name="LeftSymbol" type="Label" parent="Default" unique_id=2046595477]
+visible = false
+layout_mode = 0
+offset_left = -30.0
+offset_right = 10.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_aqvyx")
+theme_override_font_sizes/font_size = 61
+text = ">"
+
+[node name="RightSymbol" type="Label" parent="Default" unique_id=667099569]
+visible = false
+layout_mode = 0
+offset_left = 150.0
+offset_right = 190.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_aqvyx")
+theme_override_font_sizes/font_size = 61
+text = "<"
+
 [node name="Honoured One" type="TextureButton" parent="." unique_id=48248734]
 layout_mode = 0
-offset_left = 317.0
-offset_top = 93.0
-offset_right = 650.0
-offset_bottom = 496.0
+offset_left = 225.0
+offset_top = 65.0
+offset_right = 558.0
+offset_bottom = 468.0
 scale = Vector2(0.5, 0.5)
 texture_normal = ExtResource("2_y0c4h")
 
+[node name="HonouredOne" type="Label" parent="Honoured One" unique_id=433994157]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 422.0
+offset_right = 258.0
+offset_bottom = 453.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_aqvyx")
+theme_override_font_sizes/font_size = 30
+text = "Honoured One"
+
+[node name="LeftSymbol" type="Label" parent="Honoured One" unique_id=549262025]
+visible = false
+layout_mode = 0
+offset_left = -30.0
+offset_right = 10.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_aqvyx")
+theme_override_font_sizes/font_size = 61
+text = ">"
+
+[node name="RightSymbol" type="Label" parent="Honoured One" unique_id=288453024]
+visible = false
+layout_mode = 0
+offset_left = 150.0
+offset_right = 190.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_aqvyx")
+theme_override_font_sizes/font_size = 61
+text = "<"
+
 [node name="Label" type="Label" parent="." unique_id=505096945]
 layout_mode = 0
-offset_left = 560.0
-offset_top = 23.0
-offset_right = 668.0
+offset_left = 525.0
+offset_top = 18.0
+offset_right = 647.0
 offset_bottom = 79.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_aqvyx")
-theme_override_font_sizes/font_size = 50
+theme_override_font_sizes/font_size = 60
 text = "SKINS"
 
 [node name="Back Button" type="Button" parent="." unique_id=1434948684]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 540.0
-offset_top = 423.0
-offset_right = 682.0
-offset_bottom = 485.0
+offset_left = 542.0
+offset_top = 517.0
+offset_right = 684.0
+offset_bottom = 579.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_aqvyx")
@@ -72,7 +138,8 @@ text = "BACK"
 [node name="LeftSymbol" type="Label" parent="Back Button" unique_id=1252300039]
 visible = false
 layout_mode = 0
-offset_right = 40.0
+offset_left = -30.0
+offset_right = 10.0
 offset_bottom = 62.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_aqvyx")
@@ -82,8 +149,8 @@ text = ">"
 [node name="RightSymbol" type="Label" parent="Back Button" unique_id=863471630]
 visible = false
 layout_mode = 0
-offset_left = 248.0
-offset_right = 288.0
+offset_left = 150.0
+offset_right = 190.0
 offset_bottom = 62.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_aqvyx")
