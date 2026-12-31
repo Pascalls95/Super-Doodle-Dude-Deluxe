@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 @onready var player_node: CharacterBody2D = get_parent().get_node("Player")
-var speed: float = 55.0
+var speed: float = 65.0
 var gravity = 15
 
 @export_range(-1, 1) var dir: int = 1
