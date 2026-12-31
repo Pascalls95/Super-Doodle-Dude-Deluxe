@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c58erl0kjoqrt"]
 
 [ext_resource type="Texture2D" uid="uid://b55ii4xytvuri" path="res://Assets/Player/default/Super Doodle Dude (1).png" id="1_2a2m2"]
-[ext_resource type="Script" uid="uid://dij2nubpf7vx0" path="res://Scenes/skins.gd" id="1_y0c4h"]
+[ext_resource type="Script" uid="uid://dij2nubpf7vx0" path="res://Scripts/skins.gd" id="1_y0c4h"]
 [ext_resource type="Texture2D" uid="uid://v7634u1qni34" path="res://Assets/Player/honouredone/Super Doodle Dude (24).png" id="2_y0c4h"]
 [ext_resource type="FontFile" uid="uid://c4si22m4c0odj" path="res://Assets/Fonts/GamjaFlower-Regular.ttf" id="4_aqvyx"]
 [ext_resource type="Texture2D" uid="uid://f5fxfc0ekg8o" path="res://Assets/Player/santa/Super Doodle Dude (35).png" id="5_u8to8"]
