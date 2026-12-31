@@ -4,6 +4,8 @@ extends CharacterBody2D
 var speed: float = 65.0
 var gravity = 15
 
+@onready var animated_sprite = $Sprite2D
+
 @export_range(-1, 1) var dir: int = 1
 
 func _ready() -> void:
@@ -25,6 +27,9 @@ func _physics_process(delta: float) -> void:
 	velocity.y += gravity
 	move_and_slide()
 	
+	if dir !=0:
+		animated_sprite.play("walk")
+	
 func _wait_dir_change(desired_dir: int):
 	await get_tree().create_timer(0.5).timeout
 	dir = desired_dir
@@ -32,5 +37,6 @@ func _wait_dir_change(desired_dir: int):
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body == player_node:
-		get_tree().call_deferred("reload_current_scene")
+		if body.has_method("lose_life"):
+			body.lose_life()
 	pass # Replace with function body.
