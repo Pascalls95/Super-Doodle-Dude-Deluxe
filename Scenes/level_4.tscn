@@ -394,7 +394,7 @@ metadata/_edit_use_anchors_ = true
 
 [node name="NextLevel" type="Area2D" parent="." unique_id=913467942]
 script = ExtResource("20_koh4j")
-next_level = "uid://bdajwsgq6sj2e"
+next_level = "uid://dv7up1x52csqd"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="NextLevel" unique_id=1801791716]
 position = Vector2(8272.375, -371.875)
