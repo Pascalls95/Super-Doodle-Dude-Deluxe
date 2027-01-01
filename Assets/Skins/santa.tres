@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cds7fp4xvc4ia" path="res://Assets/Player/santa/Super Doodle Dude (40).png" id="2_3aoms"]
 [ext_resource type="Texture2D" uid="uid://0sdy2hdxtxfy" path="res://Assets/Player/santa/Super Doodle Dude (41).png" id="3_64bdw"]
 [ext_resource type="Texture2D" uid="uid://rw77fxl0680x" path="res://Assets/Player/santa/Super Doodle Dude (42).png" id="4_gbsi7"]
+[ext_resource type="Texture2D" uid="uid://c7cvvht4ll2ro" path="res://Assets/Player/default/Super Doodle Dude (8).png" id="4_j08rp"]
 [ext_resource type="Texture2D" uid="uid://7vasgj4ss1aa" path="res://Assets/Player/santa/Super Doodle Dude (36).png" id="5_64bdw"]
 [ext_resource type="Texture2D" uid="uid://b7shwf0o7j3y" path="res://Assets/Player/santa/Super Doodle Dude (37).png" id="6_gbsi7"]
 [ext_resource type="Texture2D" uid="uid://bg367pa6wc82j" path="res://Assets/Player/santa/Super Doodle Dude (38).png" id="7_j08rp"]
@@ -28,6 +29,9 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("4_gbsi7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_j08rp")
 }],
 "loop": false,
 "name": &"jump",
